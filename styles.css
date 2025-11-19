@@ -1,0 +1,157 @@
+.header{
+    display: flex;
+    background-image: url(img1.jpg);
+    width: 100%;
+    height: 650px;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background-size: cover;
+    color: white;
+}
+
+.header__nav{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+}
+
+.header__options{
+    display: flex;
+    flex-direction: row;
+    width: 30%;
+    justify-content: space-between;
+    font-size: 20px;
+    margin: 50px;
+}
+.header__options:hover{
+    text-decoration: underline 2px;
+}
+
+.header__box{
+    align-self: center;
+    width: 40%;
+    font-size: 30px;
+}
+
+.Travel{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    height: 900px;
+}
+
+.Travel__box{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    height: 800px;
+    width: 100%;
+    background-color: white;
+    text-align: justify;
+}
+
+.Travel__subbox{
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    margin-top: 10px;
+    justify-content: center;
+}
+
+.Travel__textbox{
+    width: 30%;
+}
+
+.Travel__title{
+    font-size: 35px;
+}
+
+.Travel__text{
+    font-size: 20px;
+}
+
+.Travel__img2{
+    margin-top: 20px;
+    width: 500px;
+}
+
+.Keep{
+    width: 100%;
+    height: 900px;
+}
+
+.Keep__header{
+    width: 100%;
+    height: 600px;
+    background-image: url(img3.jpg);
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+.Keep__box{
+    margin-top: 100px;
+    width: 600px;
+    height: 100px;
+    color: white;
+}
+
+.Keep__boxtitle{
+    font-size: 70px;
+}
+
+.Keep__boxtext{
+    font-size: 23px;
+}
+
+.Keep__content{
+    display: flex;
+    justify-content: center;
+}
+
+.Keep__grid{
+    margin-top: 75px;
+    width: 70%;
+    height: 500px;
+    display: grid;
+    grid-template-areas: 
+        "a b"
+        "c d"
+    ;
+    gap: 100px;
+}
+
+.Keep__gridbox{
+    display: flex;
+    gap: 20px;
+}
+
+.Keep__gridbox--1{
+    grid-area: a;
+}
+.Keep__gridbox--2{
+    grid-area: b;
+}
+.Keep__gridbox--3{
+    grid-area: c;
+}
+.Keep__gridbox--4{
+    grid-area: d;
+}
+
+.Keep__gridimg{
+    margin-top: 20px;
+    width: 150px;
+    height: 100px;
+}
+
+.Keep__grid-title{
+    font-size: 25px;
+}
+.Keep__grid-text{
+    font-size: 20px;
+    text-align: justify;
+}
